@@ -1,0 +1,53 @@
+================================================================================
+  PUSH THIS PROJECT TO GITHUB — follow in order (nothing secret goes in files)
+================================================================================
+
+Repo: https://github.com/shagunkombee/Hackathon3.0-.git
+Branch: main
+
+--------------------------------------------------------------------------------
+STEP 1 — Create a token (if you do not have one)
+--------------------------------------------------------------------------------
+  GitHub → Settings → Developer settings → Personal access tokens
+
+  Classic token: enable scope "repo"
+  OR Fine-grained: pick repo Hackathon3.0- → Permission "Contents: Read and write"
+
+  Copy the token ONCE. Do not paste it into chat or commit it to the project.
+
+--------------------------------------------------------------------------------
+STEP 2 — Open PowerShell IN THIS FOLDER
+--------------------------------------------------------------------------------
+  cd "c:\Users\Kombee\Desktop\vision_cart"
+
+--------------------------------------------------------------------------------
+STEP 3 — Optional: clear old GitHub login (if push failed with "403" before)
+--------------------------------------------------------------------------------
+  Run the helper script (may ask you to sign in again):
+
+    powershell -ExecutionPolicy Bypass -File .\push_with_github_login.ps1
+
+  OR manually: Windows → Credential Manager → remove entries for github.com
+
+--------------------------------------------------------------------------------
+STEP 4 — Push
+--------------------------------------------------------------------------------
+    git push -u origin main
+
+  When Git asks:
+    Username:  your GitHub username (must have push rights to the repo)
+    Password:  paste your PERSONAL ACCESS TOKEN (not your GitHub password)
+
+--------------------------------------------------------------------------------
+STEP 5 — If "permission denied"
+--------------------------------------------------------------------------------
+  The GitHub account you use must own the repo OR be added as Collaborator
+  (Write) on: shagunkombee / Hackathon3.0-
+
+--------------------------------------------------------------------------------
+Quick command summary (after Step 2)
+--------------------------------------------------------------------------------
+  git status
+  git push -u origin main
+
+================================================================================
